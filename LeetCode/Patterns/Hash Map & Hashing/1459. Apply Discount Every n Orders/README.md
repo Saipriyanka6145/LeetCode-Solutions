@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/apply-discount-every-n-orders/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Array, Hash Table, Design
 
 ### 🚀 Performance
-- **Runtime:** 39 ms
-- **Memory:** 30.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
